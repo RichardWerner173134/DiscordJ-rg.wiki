@@ -1,5 +1,8 @@
 Welcome to the DiscordJ-rg wiki!
+Das ist die Home Seite.
 
+
+Hier sind die Unterseiten:
 * [Subpage 1](https://github.com/RichardWerner173134/DiscordJ-rg/wiki/Subpage-1)
 * [Subpage 2](https://github.com/RichardWerner173134/DiscordJ-rg/wiki/Subpage-2)
 
