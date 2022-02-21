@@ -1,3 +1,3 @@
 Subpage Test
 
-[Back](https://github.com/RichardWerner173134/DiscordJ-rg/wiki/home)
+[Back to Home](https://github.com/RichardWerner173134/DiscordJ-rg/wiki)
