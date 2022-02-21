@@ -1,4 +1,4 @@
 Welcome to the DiscordJ-rg wiki!
 
-* [Subpage 1](Subpage 1)
+* [Subpage 1](https://github.com/RichardWerner173134/DiscordJ-rg/wiki/Subpage-1)
 
